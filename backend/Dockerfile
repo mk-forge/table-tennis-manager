@@ -1,4 +1,4 @@
-FROM node:22-alpine
+FROM node:26-alpine
 
 WORKDIR /app
 
@@ -9,5 +9,7 @@ COPY . .
 RUN npx prisma generate
 
 EXPOSE 3000
+
+USER node
 
 CMD ["sh", "-c", "npx prisma migrate deploy && node server.js"]

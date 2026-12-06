@@ -6,7 +6,31 @@ let app = express();
 let prisma = new PrismaClient();
 
 app.use(express.json());
-app.use(cors());
+
+const allowedOrigins = process.env.ALLOWED_ORIGINS
+  ? process.env.ALLOWED_ORIGINS.split(',').map(origin => origin.trim())
+  : ['http://localhost:3000'];
+
+app.use(cors({
+  credentials: true,
+  origin: function (origin, callback) {
+    if (!origin) return callback(null, true);
+
+    if (allowedOrigins.includes(origin))
+      return callback(null, true);
+
+    return callback(null, false);
+  }
+}));
+
+app.use((req, res, next) => {
+  if (['POST', 'PUT', 'PATCH', 'DELETE'].includes(req.method)) {
+    let origin = req.headers.origin;
+    if (origin && !allowedOrigins.includes(origin))
+      return res.status(403).json({ error: 'Požadavek z nepovolené domény.' });
+  }
+  next();
+});
 
 app.use((req, res, next) => {
   res.set('Cross-Origin-Opener-Policy', 'same-origin');
