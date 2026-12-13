@@ -2,10 +2,10 @@ FROM node:26.14.0-alpine
 
 WORKDIR /app
 
-COPY package*.json ./
-RUN npm install
+COPY --chown=node:node package*.json ./
+RUN npm install && chown -R node:node /app/node_modules
 
-COPY . .
+COPY --chown=node:node . .
 
 EXPOSE 3000
 
