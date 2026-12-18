@@ -1,14 +1,14 @@
 # Table Tennis Manager
 
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-8CC84C?logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-0C344B?logo=prisma&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-1D63ED?logo=docker&logoColor=white)
-![Render](https://img.shields.io/badge/Render-000000?logo=render&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
-![Neon](https://img.shields.io/badge/Neon-37C490?logo=neon&logoColor=white)
+![React](https://shieldcn.dev/badge/React.svg?color=61DAFB&logo=react&valueColor=white&logoColor=white&size=xs&height=20&fontSize=11&iconSize=12&radius=3&padX=6)
+![Node.js](https://shieldcn.dev/badge/Node.js.svg?color=8CC84C&logo=nodedotjs&valueColor=white&logoColor=white&size=xs&height=20&fontSize=11&iconSize=12&radius=3&padX=6)
+![Express](https://shieldcn.dev/badge/Express.svg?color=000000&logo=express&valueColor=white&logoColor=white&size=xs&height=20&fontSize=11&iconSize=12&radius=3&padX=6)
+![Prisma](https://shieldcn.dev/badge/Prisma.svg?color=0C344B&logo=prisma&valueColor=white&logoColor=white&size=xs&height=20&fontSize=11&iconSize=12&radius=3&padX=6)
+![PostgreSQL](https://shieldcn.dev/badge/PostgreSQL.svg?color=336791&logo=postgresql&valueColor=white&logoColor=white&size=xs&height=20&fontSize=11&iconSize=12&radius=3&padX=6)
+![Docker](https://shieldcn.dev/badge/Docker.svg?color=1D63ED&logo=docker&valueColor=white&logoColor=white&size=xs&height=20&fontSize=11&iconSize=12&radius=3&padX=6)
+![Render](https://shieldcn.dev/badge/Render.svg?color=000000&logo=render&valueColor=white&logoColor=white&size=xs&height=20&fontSize=11&iconSize=12&radius=3&padX=6)
+![Cloudflare](https://shieldcn.dev/badge/Cloudflare.svg?color=F38020&logo=cloudflare&valueColor=white&logoColor=white&size=xs&height=20&fontSize=11&iconSize=12&radius=3&padX=6)
+![Neon](https://shieldcn.dev/badge/Neon.svg?color=37C490&logo=neon&valueColor=white&logoColor=white&size=xs&height=20&fontSize=11&iconSize=12&radius=3&padX=6)
 
 Full-stack application for managing table tennis players and matches.
 
